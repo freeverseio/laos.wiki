@@ -21,6 +21,6 @@ NOW:
 
 2. The order of some of the input arguments in those methods, as well as in the emitted events has changed. This also implies that the signature (topic0) of some events may have changed. Check the [full spec](https://github.com/freeverseio/laos/issues/149) to verify the methods your DApp was using.
 
-
+3. The Universal Location format will be fully specified, most likely, during Nov 17th. Find it here: [Universal Location Format Spec](https://github.com/freeverseio/laos/issues/177)
 
 
