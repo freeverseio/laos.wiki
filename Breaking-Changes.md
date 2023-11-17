@@ -2,7 +2,7 @@
 
 ### v4.0.0 -> vX.x.x (due on Tuesday Nov 21)
 
-* Change of pattern in Evochain ([full speficification](https://github.com/freeverseio/laos/issues/149))
+1. Change of pattern in Evochain ([full speficification](https://github.com/freeverseio/laos/issues/149))
     * Previously, all methods and events were done to the same `precompileAddress = 0x0000000000000000000000000000000000000403`).
     * Now, there will only be 1 method (and the corresponding event) at `precompileAddress`: `createCollection`.
     * Now, instead of returning `uint64 collectionId`, it will return `address collectionAddress`. If you were parsing events, the new event includes this new type.
@@ -18,3 +18,9 @@ NOW:
 1. 0x0000000000000000000000000000000000000403.createCollection(owner) ===> get collectionAddress
 2. collectionAddress.mintWithExternalURI(slot, ....)
 ```
+
+2. The order of some of the input arguments in those methods, as well as in the emitted events has changed. This also implies that the signature (topic0) of some events may have changed. Check the [full spec](https://github.com/freeverseio/laos/issues/149) to verify the methods your DApp was using.
+
+
+
+
